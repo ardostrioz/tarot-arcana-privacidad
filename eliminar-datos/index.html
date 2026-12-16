@@ -1,59 +1,16 @@
 <!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Eliminación de datos de Tarot Arcana: Android 1.0.1 y funciones previstas para 1.0.2.">
-<title>Eliminación de datos — Tarot Arcana</title>
-<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#100d1e;color:#eee8f5;font:16px/1.75 system-ui,Arial,sans-serif}main{max-width:840px;margin:auto;padding:44px 23px 75px}h1{font-size:clamp(2rem,5vw,2.6rem);color:#f0d18c}h2{font-size:1.2rem;color:#f0d18c;margin-top:32px}a{color:#ddbcff}p,li{margin-bottom:12px}.note{background:#262039;border-left:4px solid #d6b774;padding:14px 18px}.sub{color:#c9bcda}footer{margin-top:38px;border-top:1px solid #51466a;padding-top:18px}</style>
-</head>
-<body><main>
-<p class="sub">TAROT ARCANA · ARDOSTRIOZ DIGITAL</p>
-<h1>Solicitar eliminación de datos</h1>
-<p class="sub">Última actualización: 22 de octubre de 2026</p>
-<p class="note"><strong>Versiones Android:</strong> la versión actualmente distribuida en pruebas internas es la 1.0.1. Las referencias a 1.0.2 describen funciones preparadas en desarrollo, todavía no distribuidas.</p>
-<p>Esta página explica cómo borrar datos locales y solicitar la revisión y eliminación de registros identificables relacionados con Tarot Arcana (<code>com.ardostrioz.tarotarcana</code>). No es necesario crear una cuenta para utilizar la aplicación.</p>
-
-<section><h2>1. Borrar lecturas y preferencias del dispositivo</h2>
-<ol>
-<li><strong>Una lectura:</strong> abre la Bitácora y pulsa «Eliminar» en la entrada que quieras quitar. En el código revisado, este botón no muestra un diálogo adicional de confirmación: comprueba la entrada antes de pulsarlo.</li>
-<li><strong>El conjunto de lecturas y preferencias:</strong> abre las opciones «Lecturas y preferencias» y pulsa «Borrar mis lecturas y preferencias». La aplicación solicita confirmación antes de ejecutar ese borrado. Si cancelas el diálogo, no se ejecuta el borrado conjunto.</li>
-<li>Si aparece un aviso de error de almacenamiento o de borrado, no des por terminada la eliminación; comprueba el estado de la Bitácora antes de volver a intentarlo.</li>
-</ol>
-<p>El borrado conjunto abarca las lecturas, preferencias, favoritos y progreso de juegos gestionados en ese almacenamiento local, incluidas sus claves heredadas. No borra registros del servidor ni los registros separados de progreso económico o derechos. Las opciones disponibles pueden variar en versiones anteriores.</p>
-<p><strong>Importante para la futura 1.0.2:</strong> borrar lecturas y preferencias no elimina automáticamente el comprobante nativo de la primera carta gratuita ni los documentos exportados. Eliminar una lectura tampoco revoca por sí mismo el acceso reconocido a una carta.</p>
-<p>Como alternativa de mayor alcance, puedes borrar los datos de la aplicación desde los ajustes de Android o desinstalarla. Esto puede eliminar también el comprobante y otros registros privados locales: se puede perder el acceso a reexportar la carta que dependía de ese comprobante. No se ofrece recuperación del comprobante entre dispositivos. Estas acciones no garantizan borrar archivos exportados, información del servidor ni respaldos históricos.</p>
-</section>
-
-<section><h2>2. Solicitar eliminación de datos asociados al servidor</h2>
-<ol>
-<li>Envía un correo electrónico a <a href="mailto:ardostrioz@hotmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos%20Tarot%20Arcana">ardostrioz@hotmail.com</a> con el asunto «Solicitud de eliminación de datos Tarot Arcana».</li>
-<li>Indica que utilizaste Tarot Arcana y qué registros del servicio u otros datos identificables deseas que se revisen. Describe de forma general tu solicitud y, si resulta útil, una fecha aproximada de uso. Para los datos locales puedes solicitar orientación; el correo no borra automáticamente el contenido de tu dispositivo.</li>
-<li>El responsable revisará si existen registros identificables y si es posible verificar legítimamente su asociación. Podrá solicitar datos mínimos adicionales si son indispensables para proteger la información de terceros.</li>
-</ol>
-<p><strong>No envíes</strong> contraseñas, números bancarios, claves de acceso, capturas sensibles ni el texto completo de tus preguntas.</p>
-<p>La pregunta y su categoría se procesan en el backend de Tarot Arcana alojado en Railway. El borrado local de la Bitácora es independiente de ese procesamiento. No prometemos eliminar registros que no puedan vincularse de forma fiable al solicitante ni fijamos aquí un plazo de respuesta que no se haya establecido.</p>
-</section>
-
-<section><h2>3. Qué datos se eliminan o pueden conservarse</h2>
-<p><strong>Bitácora y preferencias:</strong> los controles descritos permiten eliminar una entrada o el conjunto de datos locales que gestionan. No eliminan por sí mismos los registros separados de derechos ni habilitan compras, Premium o recompensas. Las funciones comerciales permanecen deshabilitadas en la configuración Android RELEASE revisada.</p>
-<p><strong>Comprobante de la primera carta gratuita, previsto para 1.0.2:</strong> es un registro privado local separado de la Bitácora. Cuando existe una exportación nativa verificada, contiene el identificador de esa carta, una huella SHA-256 del archivo original y el estado necesario para recordar la entrega y recuperar interrupciones. No equivale a una compra, no contiene la imagen exportada y no autoriza otras cartas. Se conserva al usar «Borrar mis lecturas y preferencias», por lo que la carta puede seguir apareciendo en Mi colección. Un registro histórico sin identidad verificable no permite reconstruir esa carta.</p>
-<p><strong>Imágenes exportadas:</strong> se guardan por separado en la ubicación elegida mediante el selector de documentos de Android. Para eliminarlas, utiliza el gestor de archivos o el proveedor donde las guardaste. Borrar la Bitácora, borrar datos de la aplicación o desinstalarla no garantiza eliminar esas copias externas.</p>
-<p><strong>En el servicio:</strong> las consultas y resultados se procesan para proporcionar lecturas, controles de seguridad y prevención de solicitudes duplicadas. Si podemos identificar con seguridad registros asociados a una solicitud, evaluaremos su eliminación o anonimización, considerando restricciones técnicas y obligaciones aplicables. Este canal no constituye una función automática de borrado integral del servidor.</p>
-</section>
-
-<section><h2>4. Plazos de conservación y excepciones</h2>
-<p><strong>Bitácora local:</strong> Android 1.0.1 y versiones anteriores pueden limitarla a 20 lecturas; en el código de 1.0.1 revisado, guardar otra lectura recorta la lista a las 20 más recientes. El código preparado para 1.0.2 elimina ese recorte automático, pero no recupera entradas que ya se hubieran eliminado. Siguen existiendo límites físicos y de cuota: una lectura nueva puede no guardarse si se agota el espacio o falla el almacenamiento. No se ofrece almacenamiento ilimitado.</p>
-<p><strong>Comprobante y exportaciones pendientes:</strong> el comprobante privado de la futura 1.0.2 está diseñado para conservarse al cerrar la aplicación y actualizar la misma instalación; queda excluido del respaldo automático y puede perderse al borrar los datos de la aplicación o desinstalarla. No hay sincronización entre dispositivos. Una exportación pendiente puede conservar temporalmente la referencia al documento elegido y un permiso de lectura limitado a ese documento, hasta resolver la operación y completar su limpieza. Una interrupción o un fallo de acceso puede retrasarla; no se promete un plazo fijo no verificado.</p>
-<p><strong>Procesamiento temporal del servidor:</strong> el código de backend revisado en la rama de desarrollo configura 30 minutos para borradores y respuestas temporales, y 24 horas para huellas de claves que previenen duplicidades. La limpieza es periódica y puede esperar operaciones en curso. Estos parámetros del código no certifican los plazos efectivos del backend actualmente desplegado. Actualizar la aplicación Android no actualiza automáticamente el servidor.</p>
-<p>Los registros del alojamiento, las bases de datos comerciales preparadas y las copias de seguridad pueden tener otros periodos, cuya configuración efectiva requiere verificación. No prometemos que todos los registros se eliminen automáticamente a los 30 minutos, ni que borrar datos locales elimine registros del servidor o respaldos históricos.</p>
-<p>Los periodos aplicables a copias almacenadas por proveedores externos dependen también de sus condiciones.</p>
-</section>
-
-<section><h2>5. Contacto y privacidad</h2>
-<p>Responsable público: <strong>ARDOSTRIOZ DIGITAL</strong>. Correo: <a href="mailto:ardostrioz@hotmail.com">ardostrioz@hotmail.com</a>. Consulta también la <a href="../">Política de Privacidad de Tarot Arcana</a>.</p>
-<p class="note">Esta página proporciona instrucciones y un canal de solicitud; no representa una función automática de eliminación integral del backend. Cada solicitud debe evaluarse y verificarse de manera segura.</p>
-<p class="sub">Fecha de actualización: 22 de octubre de 2026. Las referencias a 1.0.2 no anuncian su distribución.</p>
-</section>
-<footer>Tarot Arcana · ARDOSTRIOZ DIGITAL</footer>
-</main></body></html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Solicitar eliminación de datos — Tarot Arcana Lux</title>
+<style>html{color-scheme:light dark}body{font:1.06rem/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1.2rem;overflow-wrap:anywhere}h1,h2{line-height:1.25}h1{font-size:1.9rem}h2{font-size:1.3rem;margin-top:1.6em}nav a{display:block;padding:.7rem 0}li+li{margin-top:.7rem}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}</style></head>
+<body><main><header><p>Tarot Arcana Lux · ARDOSTRIOZ DIGITAL</p><h1>Solicitar eliminación de datos</h1><p>Android 1.0.7 · 16 de diciembre de 2026</p></header>
+<p>Para solicitar la eliminación de datos de Tarot Arcana Lux (<code>com.ardostrioz.tarotarcana</code>), escribe a ARDOSTRIOZ DIGITAL en <a href="mailto:ardostrioz@hotmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos%20Tarot%20Arcana%20Lux">ardostrioz@hotmail.com</a>. Puedes usar el asunto «Solicitud de eliminación de datos Tarot Arcana Lux». No se requiere una cuenta de Tarot Arcana.</p>
+<h2>Datos del dispositivo</h2><p>En «Mis lecturas» pulsa «Eliminar» en la entrada que quieras quitar. Para varias entradas utiliza «Borrar mis lecturas y preferencias» y confirma. Para quitar el alias, deja vacío su campo. Borrar todos los datos desde Android o desinstalar la aplicación también puede hacer que pierdas lecturas, preferencias y datos de instalación. El diario no se sincroniza.</p>
+<h2>Datos del servidor</h2><p>Indica qué tipo de información deseas eliminar y, si es útil, la fecha aproximada de uso. No envíes contraseñas, claves, tokens de compra, datos bancarios ni el contenido completo de tus consultas. Antes de borrar datos del dispositivo, consulta por correo si necesitas ayuda para identificar la información del servidor.</p>
+<p>Revisaremos la solicitud y, si es indispensable, pediremos una comprobación mínima de tu relación con los registros. Pueden incluir interpretaciones pendientes, reportes y datos de instalación, operaciones y derechos. Evaluaremos su eliminación o anonimización, las obligaciones aplicables y la necesidad de conservar comprobantes de suscripciones o evitar duplicados. Explicaremos si un registro no puede vincularse con seguridad o requiere conservación. Las copias de respaldo pueden tener ciclos distintos.</p>
+<p>Los reportes caducan a los 30 días. Una interpretación aceptada puede seguir pendiente sin caducidad hasta que se confirme su guardado. Tras la confirmación, la ventana de recuperación es de 30 minutos. No hay un plazo automático único para los registros comerciales. El borrado local no solicita el borrado del servidor ni cancela Premium. Gestiona la suscripción en Google Play.</p>
+<h2>Publicidad y recompensas</h2>
+<p>En la modalidad gratuita puedes ver un banner pequeño solo en resultados y elegir ver un video para obtener otra lectura. Premium activo no muestra ninguno de estos anuncios. El banner no genera una recompensa. Si solicitas revisar o eliminar registros de una recompensa, indica la fecha aproximada del video. No envíes tu identificador publicitario ni credenciales.</p>
+<p>Cuando esté disponible, «Opciones de privacidad de anuncios» permite cambiar tus elecciones. Puedes gestionar el identificador publicitario desde los ajustes de Android. Estas acciones no borran automáticamente los comprobantes de recompensas ni los datos que Google conserve en sus servicios. Consulta las <a href="https://policies.google.com/privacy?hl=es">opciones de privacidad de Google</a> para conocer sus controles.</p>
+</main>
+<nav aria-label="Más información"><a href="../index.html">Política de privacidad</a></nav>
+</body></html>
